@@ -1,0 +1,13 @@
+{
+    "name": "volna-shop-bot",
+    "version": "1.0.0",
+    "description": "Volna Shop Telegram Bot with Mini App",
+    "main": "app.js",
+    "scripts": {
+        "start": "node app.js"
+    },
+    "dependencies": {},
+    "engines": {
+        "node": ">=14.0.0"
+    }
+}
